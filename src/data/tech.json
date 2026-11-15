@@ -14,6 +14,7 @@
         { "name": "C#", "level": 3, "icon": "skill-icons:cs" },
         { "name": "C++", "level": 2, "icon": "skill-icons:cpp" },
         { "name": "Photon", "level": 2, "icon": "devicon:photonengine" },
+        { "name": "Unity NGO", "level": 2, "icon": "mdi:lan" },
         { "name": "OpenGL ES", "level": 2, "icon": "devicon:opengl" },
         { "name": "SFML", "level": 2, "icon": "devicon:sfml" },
         { "name": "Steamworks", "level": 1, "icon": "mdi:steam" }
